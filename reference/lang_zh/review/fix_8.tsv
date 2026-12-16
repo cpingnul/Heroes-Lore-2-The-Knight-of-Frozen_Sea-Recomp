@@ -1,0 +1,178 @@
+id	ZH	reason
+m/m/71.m#0	|[克莱尔]@ 我正在寻找一艘去东边岛屿的船。	grammar (measure word)
+m/m/71.m#1	$[船舶工程师]@ 什么？这个季节船出不了海，海面都冻住了。	meaning lost / broken text
+m/m/71.m#2	|[克莱尔]@ 那么什么时候才会解冻？	broken question
+m/m/71.m#3	$[船舶工程师]@ 要等到春天，大概三个月。就算海解冻了，也没有人会航行去那个岛。	broken text, missing meaning
+m/m/71.m#5	$[船舶工程师]@ 去过那里的人从来没有回来过。那里大概住着怪物，当地人从来不去，所以还是早点放弃吧。	broken text
+m/m/71.m#7	$[船舶工程师]@ 嗯……村长活了很久，他可能知道些什么。	broken text
+m/m/71.m#9	$[工程师的恋人]@ 啊……他那样努力工作的样子真帅。	mistranslation
+m/m/71.m#12	|[克莱尔]@ ……这大概就是 {马罗@ 在找的女人……她好像脑子有点问题。	nonsense word 尬
+m/m/71.m#13	$[工程师的恋人]@ 嘿嘿……你太漂亮了，想要我的丝带吗？	ribbon mistranslated as 带
+m/m/71.m#15	$[工程师的恋人]@ {马罗@……？嘿嘿，他很英俊，而且很可爱……	missing words, handsome mistranslated
+m/m/71.m#18	|[克莱尔]@ ……唉，没救了。她这个样子我没法告诉她真相，只能善意地撒个小谎。	missing meaning
+m/m/72.m#5	'[伊恩]@ 怎么了？	mistranslation (What is it?)
+m/m/72.m#6	$[村民]@ 这个人说他们来自首都，他们会不会是间谍什么的？	nonsense word 间
+m/m/72.m#10	$[伊恩的下属]@ 你认识伊恩船长？那就当我没说过你是间谍。	mistranslation
+m/m/72.m#13	'[蒂尔]@ 怎么了？	mistranslation
+m/m/72.m#14	|[克莱尔]@ 不……你只是看起来像一个人。你认识一个叫 {西比勒@ 的人吗？	missing content, name (Sibyl -> 西比勒)
+m/m/72.m#16	|[克莱尔]@ 所以你就是失踪的儿子 {蒂尔@。	broken control code / name
+m/m/72.m#17	'[蒂尔]@ 我父亲让你来找我的吗？如果你再见到他，请告诉他我很抱歉，但我没有打算回去。	missing content, typo 意
+m/m/72.m#18	'[蒂尔]@ 我父亲在战争期间不公正地升到了现在的位置。我不打算追随这样的父亲。	missing sentence
+m/m/72.m#19	|[克莱尔]@ ……我明白了。	mistranslation
+m/m/73.m#2	$[铁匠]@ 辛德拉夫曾以锻造技艺闻名……	mistranslation
+m/m/73.m#5	|[克莱尔]@ 怎么了？	mistranslation
+m/m/73.m#6	$[驯兽师]@ 没什么。看到你的野兽，勾起了我的一些旧回忆……	mistranslation
+m/m/73.m#9	$[驯兽师]@ 动物与主人在精神上相连，并能激发主人平时不会用到的感官，让主人发挥超人的能力。	truncated sentence
+m/m/73.m#10	$[驯兽师]@ 但这似乎让 {肯尼思@ 不满。	name (Kenneth -> 肯尼思), mistranslation
+m/m/73.m#11	$[驯兽师]@ 在统一战争期间，我们国家立即向阿斯克拉投降。我们没有力量，也不想打仗。	missing sentence
+m/m/73.m#12	$[驯兽师]@ 但 {肯尼思@ 无视协议，践踏了我们的祖国，然后杀害了所有与野兽研究有关的人，并没收了我们所有的数据。	name (Kenneth -> 肯尼思)
+m/m/73.m#13	$[驯兽师]@ 我勉强活了下来，但……	mistranslation
+m/m/73.m#14	$[驯兽师]@ 但当时，在肯尼思手下效力的 {里德家族@ 秘密偷运出了重要数据。	name (Kenneth), missing words, broken text
+m/m/73.m#15	$[驯兽师]@ {里德家族@ 无耻地声称，那些数据是第一任教会领袖瓜尔维格留下的，以证明自己的合法性。	nonsense word 其他, name
+m/m/73.m#17	|[克莱尔]@ 我好像听说过类似的东西。是瓜尔维格留下的 {秘密书@ 吗？	word order, name
+m/m/73.m#19	|[克莱尔]@ 来得正好，它现在不在里德庄园里。	mistranslation
+m/m/73.m#21	$[驯兽师]@ 你能帮我拿回来吗？这对你也一定有帮助。	mistranslation
+m/m/73.m#23	$[驯兽师]@ 我简直不敢相信你真的拿回来了……谢谢，非常感谢。	missing thanks
+m/m/73.m#24	$[驯兽师]@ 果然如我所想，我一直有个理论，看到这个证实了它。	mistranslation
+m/m/73.m#28	$[驯兽师]@ 你已经收集齐了所有需要的材料！请稍等。	missing content
+m/m/73.m#31	{动物进化血清 - 红色} 得到了！@	typo (double dash)
+m/m/73.m#32	$[驯兽师]@ 白血清需要 {3 守护灵之牙@ 和 {3 力量印记@。	nonsense word 其他, mistranslation of Fangs/Seals
+m/m/73.m#33	$[驯兽师]@ 黑血清需要 {3 光之晶体@ 和 {3 敏捷印记@。	nonsense word 其他, term
+m/m/73.m#34	$[驯兽师]@ 红血清需要 {3 智力印记@ 和 {3 意志印记@。	nonsense word 其他, term
+m/m/73.m#35	|[克莱尔]@ 哦哦，现在得到动物进化血清容易多了！	mistranslation
+m/m/74.m#0	|[克莱尔]@ 被毁的村庄怎么会……你为什么在这里？	mistranslation
+m/m/74.m#1	'[伊恩]@ 没有直接攻击我，很好。几年前，克劳斯和我一起重建了这个村庄。	missing content
+m/m/74.m#2	'[伊恩]@ 现在这里住着几名叛军，还有从索尔蒂亚回来的人。	Rebel -> 叛军 (glossary)
+m/m/74.m#3	'[伊恩]@ 这就是我来这里的原因。	mistranslation
+m/m/74.m#9	'[伊恩]@ 除了克劳斯，村子被毁时还有不少人在{辛德拉夫@之外。	mistranslation, control code placement
+m/m/74.m#11	'[伊恩]@ 现在让我问个问题。你为什么来这里？	missing question
+m/m/74.m#12	|[克莱尔]@ ……哈。	mistranslation
+m/m/74.m#14	'[伊恩]@ 被乌尔丽克骗了，{奥丁@被抓走了，你在克劳斯的帮助下逃了出来……	name (Ulrike, Odin), missing content
+m/m/74.m#18	'[伊恩]@ 肯尼思和我原本来自 {索尔蒂亚@。	name (Kenneth)
+m/m/74.m#19	'[伊恩]@ 长老委员会认为，他们可以利用守护者继续隐藏。控制守护者需要精炼者不断牺牲自己。	missing sentence
+m/m/74.m#20	'[伊恩]@ 最后真相大白，混乱中守护者发了狂。我的朋友 {雷亚@ 为了封印它牺牲了……	nonsense name (鱼), missing words
+m/m/74.m#21	'[伊恩]@ 肯尼思来到{埃里博斯@后，与教皇联手，发动了{统一战争@。	nonsense name (鱼), name, broken text
+m/m/74.m#22	'[伊恩]@ 我以为战争一结束，就能拯救与守护者融为一体的雷亚。	truncated sentence
+m/m/74.m#23	'[伊恩]@ 一旦实现统一，就不再需要守护者的力量了。	卫兵 mistranslated as guard (Guardian)
+m/m/74.m#24	'[伊恩]@ 大致就是这样的经过。	mistranslation
+m/m/74.m#25	'[伊恩]@ 引发这一切的是这个村庄 {辛德拉夫@ 被毁。起初我以为是肯尼思干的。	truncated / name
+m/m/74.m#26	'[伊恩]@ 于是我离开了军队，遇到了克劳斯。之后的事，你大致也知道了。	missing sentence
+m/m/74.m#27	'[伊恩]@ 我们所有人都被第一任教皇{瓜尔维格@留下的预言所利用。	nonsense name (果)
+m/m/74.m#29	'[伊恩]@ 归根结底，又是关于守护者的事。{瓜尔维格@对守护者有她自己的看法。	nonsense text, name
+m/m/74.m#30	'[伊恩]@ 通常，没有精炼者的生命力，守护者就会发狂。	nonsense text (保卫人/炼油机)
+m/m/74.m#31	'[伊恩]@ 但瓜尔维格的想法不同。	name
+m/m/74.m#32	'[伊恩]@ 她宣称守护者天生就注定会失控，只能靠精炼者的生命力来封印……她是这么说的。	garbled text
+m/m/74.m#35	'[伊恩]@ 无论如何，瓜尔维格显然找到了一种方法可以将守护者"永远"封印。	untranslated speaker tag [Ian], name
+m/m/74.m#36	'[伊恩]@ 所以她创造的就是她的预言和计划：让精炼者血脉在埃里博斯延续，并让索尔蒂亚复兴。	truncated sentence
+m/m/74.m#37	|[克莱尔]@ 为了这样的理由……发动战争，那这能得到什么？	missing content
+m/m/74.m#39	'[伊恩]@ ……你现在打算做什么？你已经知道了你想知道的一切。	missing question
+m/m/74.m#40	|[克莱尔]@ 我会回到首都，{冬心@。	name consistent with 冬心 (3341)
+m/m/74.m#41	|[克莱尔]@ 我先去见乌尔丽克，让她坦白一切，然后再决定如何复仇。	name (Ulrike)
+m/m/74.m#42	'[伊恩]@ ……回到索尔蒂亚时，我说过我可以不依靠守护者保护所有人。	Guardian mistranslated as 卫士
+m/m/74.m#47	'[伊恩]@ 如果你回到圣殿然后被杀了，克劳斯救你岂不是毫无意义？	temple term (圣殿), broken text
+m/m/74.m#48	'[伊恩]@ 正面强攻是赢不了的。有没有办法偷偷潜入圣殿？	temple term, broken text
+m/m/74.m#49	|[克莱尔]@ 有一条{地下城@的路线，是我逃跑时用过的。	broken text, mistranslation
+m/m/74.m#51	'[伊恩]@ 没必要浪费时间，走吧。我在市区等你。	missing content, Downtown
+m/m/74.m#53	'[克莱尔的母亲]@ 克莱尔，躲在这里。无论发生什么，都不要出来！明白吗？	missing content
+m/m/74.m#56	}母亲把一个{护身符}挂在了我的脖子上。@	broken text
+m/m/74.m#57	|[克莱尔]@ 妈妈……	mistranslation
+m/m/74.m#59	$[士兵]@ 看来这里没有别人了。走吧。	missing content
+m/m/74.m#60	|[克莱尔]@ ……妈妈……妈妈……	mistranslation
+m/m/75.m#1	$[村长]@ 我们才刚开始重建村庄，因为它们的缘故，人们都不愿意回来。	truncated sentence
+m/m/75.m#3	$[村长]@ 怎么样？你能替我清理掉其中大约 {20@ 只吗？	broken text
+m/m/75.m#5	$[村长]@ 谢谢！拿着这个。你需要用它来炸开倒塌的墙。	broken text
+m/m/75.m#6	{炸药} 得到了！@	mistranslation (Dynamite -> 炸药, glossary-level term)
+m/m/75.m#9	$[村长]@ 就是南边{穆洛克峡谷@的那个洞穴。你需要炸开墙壁。	broken text
+m/m/75.m#10	$[村长]@ 啊……干得好！现在我可以稍微安心休息了。	broken text
+m/m/75.m#12	$[村长]@ 等着看吧，我会把这个村子重建得很气派。	mistranslation
+m/m/75.m#13	$[村民]@ 能一路走到这么深的峡谷，你自己一定也很强。	broken text
+m/m/75.m#15	$[辛德拉夫骑士]@ 啊……一位看起来很强的战士。你应该找时间去网络上结识像你这样的战士。	missing content
+m/m/75.m#16	$[辛德拉夫骑士]@ 加入协会有很多好处。协会长会给你发{工资@，战斗中你还能获得{协会技能@的支援。	broken text, Gold/Guild
+m/m/75.m#18	|[克莱尔]@ ……这可不像我。	broken text
+m/m/75.m#19	{秘银链甲手套} 得到了！@	Mithril dropped
+m/m/75.m#20	{40000} 金币得到了！@	Gold -> 金币 (glossary)
+m/m/76.m#3	|[克莱尔]@ 现在这里没什么事可办。	mistranslation
+m/m/76.m#5	|[克莱尔]@ 让开。	mistranslation
+m/m/76.m#6	'[海因茨]@ 如果你是奉教皇之命来调查先知之墓的，最好还是放弃吧。	truncated sentence
+m/m/76.m#8	'[海因茨]@ 我是科尔沃斯协会的领导者，我再次警告你，不要试图恢复守护者。	Guardian mistranslated as 卫士 (glossary: 守护者)
+m/m/76.m#15	'[海因茨]@ 看来跟你讲道理是没用的。	nonsense text
+m/m/76.m#16	|[克莱尔]@ 大家冷静点……	nonsense text
+m/m/76.m#17	|[克莱尔]@ 啊！	nonsense text
+m/m/76.m#19	'[克劳斯]@ 只有一条出路，没办法……你生气了吗？	mistranslation
+m/m/76.m#21	'[克劳斯]@ 你在生气……我承认我有些事瞒着你。现在也不能把一切都告诉你，抱歉。	truncated sentence
+m/m/76.m#22	'[克劳斯]@ 我没有打算伤害你，请至少相信这一点。	mistranslation
+m/m/76.m#23	|[克莱尔]@ 换作是你，你会相信吗？	mistranslation
+m/m/76.m#25	|[克莱尔]@ 什么事？	mistranslation
+m/m/76.m#26	'[克劳斯]@ 你刚才为什么和那个科尔沃斯成员打起来？	nonsense word (架)
+m/m/76.m#28	'[克劳斯]@ 我跟你说过……我从没向科尔沃斯通风报信。	mistranslation
+m/m/76.m#31	|[克莱尔]@ 他说这很危险，会给世界带来毁灭。	mistranslation
+m/m/76.m#33	|[克莱尔]@ 你疯了吗？要是{伊恩@一决定，这个世界就完了？	broken text
+m/m/76.m#35	|[克莱尔]@ 我在第一间地下实验室看到记录说守护者们发了狂，但……	Guardian mistranslated as 守卫
+m/m/76.m#37	|[克莱尔]@ 就这点事？我不在乎教皇怎么处置它。只是……	mistranslation
+m/m/76.m#38	'[克劳斯]@ 只要你能报仇，就足够了吗？	mistranslation
+m/m/76.m#39	|[克莱尔]@ ……嗯。	mistranslation
+m/m/76.m#40	'[克劳斯]@ 我一直想问，报仇之后你打算做什么？	mistranslation
+m/m/76.m#42	'[克劳斯]@ 那不报仇呢？	mistranslation
+m/m/76.m#45	|[克莱尔]@ ……真让人意外。你真的是祭司吗？	Priest -> 祭司 (glossary)
+m/m/76.m#46	'[克劳斯]@ 嗯……你说得太狠了。不过，把杀人当作人生目标，不是挺空虚的吗？	broken text
+m/m/76.m#47	|[克莱尔]@ 那你想让我怎么样？	mistranslation
+m/m/76.m#48	'[克劳斯]@ ……不，我只是说说。不过孤儿院的人手真的很缺……	broken text
+m/m/76.m#49	|[克莱尔]@ 那是因为主人没事就在这种地方到处乱逛。	broken text
+m/m/76.m#50	'[克劳斯]@ 嗯……这倒也是。你这么一提，我更担心了。	mistranslation
+m/m/76.m#51	|[克莱尔]@ 快回去吧。	mistranslation
+m/m/76.m#54	$[红发青年]@ 这一带总是覆盖着霜，所以才叫冰谷。	mistranslation
+m/m/76.m#55	$[短发女孩]@ 我们的村子是强盗团{科沃斯@的地盘。多亏了他们，连圣殿骑士都不敢欺负我们。	nonsense text, temple term
+m/m/76.m#56	$[科沃斯成员]@ 你不能随便闯进上面的先知之墓。这是老大的直接命令。	broken text
+m/m/77.m#0	'[自由大师]@ 你的动作不一般。	mistranslation
+m/m/77.m#1	'[自由大师]@ 你是不是在冬心跟 {杰斯@ 学过武艺？	broken text
+m/m/77.m#3	'[自由大师]@ 很久没有看到那些动作了，我很高兴。其实杰斯是我最得意的弟子。	broken text
+m/m/77.m#7	'[自由大师]@ 在 {冰谷南方@ 有个洞穴，里面住着一只叫 {守护灵@ 的曼提柯。	location name, broken text, Guardian Spirit (enm)
+m/m/77.m#9	'[自由大师]@ 击败 {守护灵@ 后再回来，我很乐意教你这项技术。	broken text
+m/m/77.m#13	$[铁匠]@ 说实话，我的锻造技术并没有提高多少。	mistranslation
+m/m/77.m#14	$[驯兽师]@ 驯养野兽出人意料地很有收获。	nonsense text
+m/m/77.m#15	$[炼金术士]@ 我需要集中精力，工作的时候请保持安静。	broken text
+m/m/77.m#16	'[自由大师]@ 不练功，身体就会变得迟钝。	mistranslation
+m/m/77.m#17	{守护灵之牙} 已交付。@	broken text, nonsense
+m/m/77.m#19	'[自由大师]@ 好，我这就教你这项技术。	mistranslation
+m/m/77.m#20	}学会了主动技能 {狮子吼}！	Active skill mistranslated as 积极技能
+m/m/77.m#21	}学会了主动技能 {闪电齐射}！	Active skill term, Lightning Barrage
+m/m/77.m#22	}学会了主动技能 {防御意志}！	Active skill term, Will to Defend
+m/m/77.m#26	{15000} 金币得到了！@	Gold -> 金币 (glossary)
+m/m/78.m#0	$[科沃斯成员]@ 海因茨船长的整支部队确实搬到了这里，但他没有说为什么，所以我也不确定。	name (Heinz -> 海因茨)
+m/m/78.m#1	$[村妇]@ 看着 {马罗@ 那边，真让人心酸。几年前战乱中他和恋人失散了，到现在连她是否还活着都不知道。	broken text
+m/m/78.m#2	$[村民]@ 那个女人不是很漂亮吗？他每天来这里，就只为了看她一眼。	missing content
+m/m/78.m#3	'[马罗]@ 你是外人？大家都因为科尔沃斯而避开这个村子，你怎么会来这里？	broken text
+m/m/78.m#4	|[克莱尔]@ 我来这里有点事……	broken text
+m/m/78.m#5	'[马罗]@ 那个……很少见到像你这样的外人，我能请你帮个忙吗？	broken text
+m/m/78.m#7	'[马罗]@ 我曾经和一位女子订过婚。美丽，善良……我的爱人，阿丽娜。	broken text
+m/m/78.m#8	'[马罗]@ 但统一战争期间，我被科尔沃斯强行征召入伍，我们就在某个{港口@分开了。	broken text
+m/m/78.m#9	'[马罗]@ 科尔沃斯答应战后送我回去，结果却在这里建起了村子。	mistranslation
+m/m/78.m#10	'[马罗]@ 连她是生是死都不知道。一天又一天，我都在泪水中度过。	broken text
+m/m/78.m#11	'[马罗]@ 要是能知道她是否还活着就好了……	broken text
+m/m/78.m#12	'[马罗]@ 她喜欢{蓝丝带@。请帮我找到她，我求你了。	broken text, ribbon
+m/m/78.m#16	'[马罗]@ 啊……	mistranslation
+m/m/78.m#17	'[马罗]@ 我早有预感，但……怎么会这样……	mistranslation
+m/m/78.m#18	'[马罗]@ 她一定去了天堂……一定是的。她是那么好的人……	broken text
+m/m/78.m#21	{配方 - 冰豹盔甲} 得到了！@	nonsense name (子子盔甲)
+m/m/78.m#22	{15000} 金币得到了！@	Gold -> 金币 (glossary)
+m/m/79.m#0	|[克莱尔]@ 辛德拉夫……我的故乡。不知道我还能不能回去。	mistranslation
+m/m/81.m#2	'[巴兹尔]@ 哎，没什么……我们大家互相帮忙。如果你在被通缉，你该不会是叛军吧？	mistranslation
+m/m/81.m#3	|[克莱尔]@ ……差不多吧。	mistranslation
+m/m/81.m#4	'[巴兹尔]@ 统一战争期间我站在阿斯克拉一边作战。战争结束后，我开始觉得这样不对。	broken text
+m/m/81.m#5	'[巴兹尔]@ 我们是统一了，但什么都没有改变，反而爆发了更多战斗。靠武力统一，什么问题也没解决。	truncated sentence
+m/m/81.m#6	'[巴兹尔]@ 哈哈……我说了些没用的。走吧，快去。	mistranslation
+m/m/81.m#8	|[克莱尔]@ 北边……对了。我的家乡，{辛德拉夫。@	broken text
+m/m/86.m#0	}进入首领房间后就无法存档。@	nonsense word 储蓄
+m/m/91.m#1	}进入首领房间后就无法存档。@	nonsense word 储蓄
+m/m/95.m#0	}被落下的岩石挡住了。@	nonsense word 阻
+m/m/95.m#1	{炸药} 已放置。	Dynamite -> 炸药, broken text
+m/m/98.m#0	$[紫兜帽战士]@ 这片森林里很少见到人……很高兴见到你。	mistranslation
+m/m/98.m#3	$[紫兜帽战士]@ 是秘密吗？不想说的话，不必告诉我。	mistranslation
+m/m/98.m#4	$[紫兜帽战士]@ 顺便说一句，看你的样子，你也是战士吧？女人走这条路可不容易……	broken text
+m/m/98.m#5	$[紫兜帽战士]@ 所以，如果你能帮我个忙，我会报答你。愿意试试吗？	mistranslation
+m/m/98.m#7	$[紫兜帽战士]@ 很好。我最近弄到一本 {配方书@，帮我做出上面列出的手套。	broken text
+m/m/98.m#12	$[紫兜帽战士]@ 哦，你带来了。你的手艺相当不错。	mistranslation (skill = craft)
+m/m/98.m#15	}学习了被动技能 {毒术精通}！	nonsense name (毒品的掌握)
+m/m/98.m#16	}学习了被动技能 {气场训练}！	nonsense name (拉训练)
+m/m/98.m#18	$[紫兜帽战士]@ 后会有期，保重。	mistranslation
+enm/enm#93	里德家族的家主	Reed Family -> 里德家族 (glossary-consistent)

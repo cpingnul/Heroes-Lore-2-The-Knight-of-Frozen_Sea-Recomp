@@ -1,0 +1,189 @@
+id	ZH	reason
+itm/09#7.name	铜鳞靴子	Scale 应为鳞甲，原译“铜级”不符
+itm/09#9.name	鳞甲靴子	“尺寸”为误译
+itm/09#11.name	钢铁鳞甲靴子	Scale 误译
+itm/09#12.name	豹皮靴子	Leopard 应为豹，原译漏掉
+itm/09#13.name	胫甲	Greaves 误译为无关字
+itm/09#14.name	秘银靴子	Mithril 误译为无意义字
+itm/09#18.name	板甲靴子	Plate Boots 误译为板鞋
+itm/09#19.name	镶钉皮靴	Studded 漏译，原译与上一条重复
+itm/09#20.name	长胫甲	Long Greaves 误译为乱码
+itm/09#23.name	黑曜石靴子	Obsidian 误译为石靴
+itm/09#25.name	冰鳞靴子	Ice Scale 误译
+itm/09#27.name	荆棘靴子	Bramble 误译为残缺词
+itm/09#28.name	黑豹皮靴子	Leopard 漏译
+itm/09#32.name	冰海靴子	Frozen Sea 按术语表译为冰海
+itm/09#33.name	冰豹鞋	Leopard 应为豹，不是狮子
+itm/09#37.name	秘银链靴	Mithril 误译为乱码
+itm/09#40.name	黑暗深渊的足迹	“黑暗深的足迹”语义不通
+itm/09#41.name	霜鳞靴子	“尺度”不是鳞甲之义，且原译残缺
+itm/09#45.name	审判官的靴子	Inquisitor 误译为查询官
+itm/09#46.name	狂战士鞋	Berserker 音译残缺，应意译
+itm/09#48.name	恶魔之蹄	“子”为乱码
+itm/09#49.name	灼热的足迹	“烂的”误译
+itm/09#50.name	幽魂之影	Wraith 误译为灵魂
+itm/10#0.name	皮革圆盾	Leather Buckler 译名残缺
+itm/10#1.name	小圆盾	Buckler 误译为“克勒”
+itm/10#5.name	圆盾	“圆”不完整
+itm/10#6.name	鸢形盾	Kite Shield 误译为鱼盾
+itm/10#7.name	熨斗盾	Heater Shield 误译
+itm/10#12.name	荆棘盾牌	Bramble 误译为石盾牌
+itm/10#14.name	秘银盾牌	Mithril 音译错误，统一为秘银
+itm/10#15.name	冰海之盾	“冰的海盾”不通顺，按术语表
+itm/10#16.name	圣殿骑士盾牌	“寺骑士”误译
+itm/10#17.name	黑曜石盾	“石盾”不明确
+itm/10#19.name	霜鳞盾牌	“冰尺度”为误译
+itm/10#24.name	活化盾牌	Animate 误译为动物
+itm/10#26.name	正义的守护者	“司法”与 Justice 不符
+itm/10#27.name	埃癸斯神盾	Aegis 误译为“鱼”
+itm/11#0.name	紫水晶项链	Amethyst 误译为乱码
+itm/11#1.name	蓝宝石护符	乱码
+itm/11#2.name	祖母绿坠饰	“色吊带”误译
+itm/11#3.name	红宝石护符	乱码
+itm/11#4.name	蓝宝石吊坠	乱码
+itm/11#5.name	石榴石护符	乱码
+itm/11#6.name	蛋白石护符	Opal 误译为“圆”
+itm/11#7.name	黄玉项链	Topaz 误译为乱码
+itm/11#8.name	青金石项链	Lapis Lazuli 误译为乱码
+itm/11#9.name	纷争之链	Chain of Strife 误译
+itm/11#10.name	活力守护符	“生命力的保护者魅力”不通顺
+itm/11#11.name	智慧护符	“智慧的”残缺
+itm/11#12.name	坚韧徽记	Fortitude 误译为“强大”
+itm/11#13.name	耐心护符	“耐心的”残缺
+itm/12#0.name	紫水晶戒指	“石环”不明确，且与宝石名不一致
+itm/12#1.name	蓝宝石戒指	同上
+itm/12#2.name	祖母绿戒指	Emerald 误译为“金环”
+itm/12#3.name	红宝石戒指	Ruby 误译为“圆环”
+itm/12#4.name	蓝宝石戒指	同 Sapphire Ring 的统一译名
+itm/12#5.name	石榴石戒指	Garnet 误译
+itm/12#6.name	石榴石戒指	Garnet 误译
+itm/12#7.name	黄玉戒指	Topaz 音译不统一，与项链统一
+itm/12#8.name	青金石戒指	Lapis Lazuli 误译
+itm/12#10.name	智力戒指	Intellect 误译为“智力圈子”
+itm/12#12.name	黑曜石戒指	Obsidian 误译为“圆”
+itm/12#13.name	纯血符文	Rune 漏译
+itm/16#0.desc	武器意志+0 ~ +4	“武器将”为误译
+itm/16#1.desc	武器意志+2 ~ +7	同上
+itm/16#2.desc	武器意志+5 ~ +10	同上
+itm/17#0.name	智力印章（较小）	Intelligence 误译为“智能密封”
+itm/17#0.desc	武器智力+0 ~ +4	“武器情报”为误译
+itm/17#1.name	智力印章（中）	同上
+itm/17#1.desc	武器智力+2 ~ +7	同上
+itm/17#2.name	智力的印章	同上
+itm/17#2.desc	武器智力+5 ~ +10	同上
+itm/18#0.name	闪光斩宝珠	Orb 应译宝珠，“球圈”不通
+itm/18#1.name	集中宝珠	同上
+itm/18#1.desc	让武器有机会恢复技能点	SP 按术语表译为技能点
+itm/18#2.name	吸收宝珠	同上
+itm/18#2.desc	让武器有机会恢复生命值	HP 按术语表译为生命值
+itm/18#3.name	抵抗宝珠	同上
+itm/18#4.name	战斗精神宝珠	同上
+itm/18#4.desc	让武器有机会在短时间内造成暴击	原译“应对危险攻击”与原文不符
+itm/18#5.name	眩晕宝珠	Stun 误译为“惊人”
+itm/18#5.desc	让武器有机会使敌人眩晕	原译“杀敌人”与原文不符
+itm/19#0.name	水之水晶	“水晶”漏掉元素，与其他水晶统一
+itm/19#2.name	大地之水晶	Earth 误译为“地球”
+itm/20#0.desc	用于武器精炼	“炼金”与 Refining 不符
+itm/23#0.name	重刃	Heavy Blade 误译为“轻刀”
+itm/23#0.desc	刀片;钢铁;抛光粉	Polishing Powder 误译为“粉”
+itm/23#1.name	风之挥击	Wind Brandish 误译为“风”
+itm/23#1.desc	重挥击;风啸	Heavy Brandish 与 Wind Whistle 误译
+itm/23#2.desc	环刀;智慧书;抛光粉	Hwandudo 误译为“德”，应为环刀
+itm/23#3.desc	雷刀;奥利哈钢;勇气的戒指	Orichalcum 误译为“鱼”
+itm/23#4.name	金属鲁克斧	Ruk Axe 漏译
+itm/23#4.desc	鲁克斧;钢铁;抛光粉	Ruk Axe 误译为“鲁克”，Polishing Powder
+itm/23#5.desc	战斧;钢铁;抛光粉	Polishing Powder 误译为“粉”
+itm/23#6.name	刽子手之斧	Executioner 误译
+itm/23#6.desc	血斧;罪人的诅咒;元素金属	Elementium 误译为“子”
+itm/23#7.desc	勇敢的斧头;精金	Adamantite 误译
+itm/23#8.desc	长剑;铜;抛光粉	Polishing Powder 误译为“粉”
+itm/23#9.desc	骑士剑;铁剑;抛光粉	Polishing Powder 误译为“粉”
+itm/23#11.name	新月弯刀	Crescent Saber 误译为“半月”
+itm/23#11.desc	黑暗杀手的剑;纷争之链	Chain of Strife 统一译名
+itm/23#12.desc	驯养的刀;战斗刀	Tamed 误译为“养的”
+itm/23#13.name	风之爪	Wind's Claw 漏译
+itm/23#13.desc	双刀;风啸	Wind Whistle 误译为“风”
+itm/23#14.name	灵魂匕首	Soul Dagger 误译为夹杂英文
+itm/23#14.desc	金属弯钩;红宝石戒指;祝福之角	Metal Crook 误译为“骗子”，Ruby Ring 统一
+itm/23#15.desc	影子杀手;金属弯钩;钢铁	Metal Crook 误译为“骗子”
+itm/23#16.name	钢铁镐	“钢铁”不完整，漏译 Pickaxe
+itm/23#16.desc	镐;钢铁	Pickaxe 误译为“鱼”
+itm/23#17.name	风之大锤	Wind Maul 误译为“风”
+itm/23#17.desc	铁锤;风啸	Maul 与 Wind Whistle 误译
+itm/23#18.name	臂击	Arm Bash 误译为“子”
+itm/23#18.desc	眩晕重击;战锤	Stun Mash 误译，War Hammer 误译
+itm/23#19.name	重连枷	Heavy Flail 误译为“风”
+itm/23#19.desc	碎颅锤;元素金属	Head Smasher 与 Elementium 误译
+itm/23#20.desc	灵魂炽炉;奥利哈钢	Soul Heater 与 Orichalcum 误译
+itm/23#23.name	钢铁面具	Steel Mask 误译为“钢面膜”（化妆品义）
+itm/23#24.desc	钢铁面具;屠杀咒语;抛光粉	Steel Mask 统一，Polishing Powder
+itm/23#26.desc	皮甲;强化皮革;抛光粉	Polishing Powder
+itm/23#27.name	冰鳞胸甲	Ice Scale Breastplate 误译为“胸罩”
+itm/23#27.desc	鳞甲胸甲;愤怒的宣言;魔幻冰	Scale Breastplate 误译为“尺度胸罩”
+itm/23#28.name	铁鳞胸甲	Iron Scale Breastplate 误译为“胸罩”
+itm/23#28.desc	鳞甲胸甲;钢铁;强化皮革	Scale Breastplate 误译
+itm/23#29.name	黑豹皮甲	Black Leopard 误译为“黑皮”
+itm/23#29.desc	豹皮甲;强化皮革;抛光粉	Leopard 误译，Polishing Powder
+itm/23#30.name	霜鳞胸甲	Frost Scale Breastplate 误译为“冰量胸罩”
+itm/23#30.desc	冰鳞胸甲;凤凰羽;精金	Phoenix Feather 与 Adamantite 误译
+itm/23#31.name	冰豹甲	Frost Leopard 误译为“冰狮子”
+itm/23#31.desc	黑豹皮甲;魔幻冰;元素金属	Leopard 与 Elementium 误译
+itm/23#32.name	科尔沃斯杀手服	Corvus Assassin Garb 译名乱码
+itm/23#32.desc	科尔沃斯协会制服;元素金属;纷争之链	Elementium 与 Chain of Strife 误译
+itm/23#33.name	审判胸甲	Inquisition 误译为“审讯”，Breastplate 误译为“胸罩”
+itm/23#33.desc	骑兵胸甲;奥利哈钢;纯血符文	Breastplate、Orichalcum、Rune 误译
+itm/23#34.desc	链手套;钢铁;抛光粉	Polishing Powder
+itm/23#35.name	寒风之触	Touch of Cold Wind 误译为“感受冷风”
+itm/23#35.desc	影子之手;风啸;强化皮革	Hand of Shadow 与 Wind Whistle 误译
+itm/23#36.name	冰鳞手套	Ice Scale Gloves 误译为“冰尺手”
+itm/23#36.desc	钢鳞手套;魔幻冰;抛光粉	Steel Scale Gloves 误译
+itm/23#37.name	黑暗之手	Hand of Darkness 统一译法
+itm/23#37.desc	影子之手;愤怒的宣言;抛光粉	Hand of Shadow 统一，Polishing Powder
+itm/23#38.desc	钢手套;精金	Adamantite 误译
+itm/23#39.desc	狼皮手套;风啸;漫游者之歌	Wind Whistle 误译为“风”
+itm/23#40.name	霜鳞手套	Frost Scale Gauntlet 误译为“冰尺度”
+itm/23#40.desc	冰海手套;元素金属;魔幻冰	Frozen Sea 按术语表，Elementium 误译
+itm/23#41.desc	贝尔迪奇的手;强化皮革;耐心护符	Berdiche 与 1414 统一为贝尔迪奇；Talisman 误译
+itm/23#42.name	审判官之手	Inquisitor 误译为“调查员”
+itm/23#42.desc	骑兵护腕;勇气的戒指;罪人的诅咒	Cavalry Wrist Guard 误译为“手腕警卫”
+itm/23#43.desc	链靴;钢铁;抛光粉	Polishing Powder
+itm/23#45.desc	狼皮鞋;风啸	Wind Whistle 误译为“风”
+itm/23#46.name	霜鳞靴子	Frost Scale Boots 误译为“冰尺度的靴子”
+itm/23#46.desc	冰鳞靴子;魔幻冰;元素金属	Ice Scale Boots 误译，Elementium 误译
+itm/23#47.desc	长胫甲;奥利哈钢;智慧书	Long Greaves 与 Orichalcum 误译
+itm/23#48.desc	皮革圆盾;强化皮革;抛光粉	Leather Buckler 与 Polishing Powder 误译
+itm/23#49.name	霜鳞盾牌	Frost Scale Shield 误译
+itm/23#49.desc	圆盾;魔幻冰;精金	Round Shield 与 Adamantite 误译
+itm/23#50.desc	熨斗盾;祝福之角;元素金属	Heater Shield 与 Elementium 误译
+itm/23#52.name	闪光斩宝珠	Orb 应译宝珠
+itm/23#52.desc	奥利哈钢;屠杀咒语	Orichalcum 误译为“鱼”
+itm/23#53.name	集中宝珠	Orb 应译宝珠
+itm/23#53.desc	元素金属;炼金石;智慧书	Elementium 误译为“子”
+itm/23#54.name	吸收宝珠	Orb 应译宝珠
+itm/23#54.desc	元素金属;炼金石;祝福之角	Elementium 误译为“子”
+itm/23#55.name	抵抗宝珠	Orb 应译宝珠
+itm/23#55.desc	钢铁;抛光粉;凤凰羽	Polishing Powder 与 Phoenix Feather 误译
+itm/23#56.name	战斗精神宝珠	Orb 应译宝珠
+itm/23#56.desc	精金;愤怒的宣言;抛光粉	Adamantite 与 Polishing Powder 误译
+itm/23#57.name	眩晕宝珠	Orb of Stun 误译为“惊人”
+itm/23#57.desc	金币;奥利哈钢;漫游者之歌	Gold 按术语表译为金币，Orichalcum 误译
+itm/23#58.name	精金	Adamantite 误译为乱码
+itm/23#58.desc	钢铁;凤凰羽;炼金石	Phoenix Feather 误译为“鱼羽”
+itm/23#59.name	元素金属	Elementium 误译为“子”
+itm/23#59.desc	金币;祝福之角;祝福的经文	Gold 按术语表译为金币
+itm/23#60.name	奥利哈钢	Orichalcum 误译为“鱼”
+itm/23#60.desc	金币;智慧书;青金石戒指	Gold 统一，Lapis Lazuli 误译
+itm/24#0.name	药水	“药物”不符 Potion
+itm/24#0.desc	恢复生命值	HP 按术语表译为生命值
+itm/25#0.name	高级药水	High Potion 误译为“酒”
+itm/25#0.desc	恢复生命值	HP 按术语表译为生命值
+itm/26#0.desc	恢复技能点	SP 按术语表译为技能点，原译不完整
+itm/27#0.name	解毒剂	Antidote 误译为“抗药物”
+itm/27#0.desc	解除了中毒状态	“治愈了毒性状况”译文生硬，且 poisoned 应为中毒
+itm/28#0.name	回城卷轴	Scroll of Return 误译为“归来卷”
+itm/28#0.desc	让你返回召回点	“回到召回地点”语义重复
+itm/30#3.name	精金	Adamantite 误译为乱码
+itm/30#4.name	元素金属	Elementium 误译为“子”
+itm/30#5.name	奥利哈钢	Orichalcum 误译为“鱼”
+itm/32#0.name	凤凰羽	Phoenix Feather 误译为“鱼羽”
+itm/32#1.name	抛光粉	Polishing Powder 误译为“粉”

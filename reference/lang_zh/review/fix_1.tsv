@@ -1,0 +1,96 @@
+id	ZH	reason
+t/bm.tdf#0	驯兽师	Beast Keeper glossary term (was 兽人)
+t/bm.tdf#9	它无法再进化。	mistranslated "evolve" as 发展; use 进化
+t/bm.tdf#16	进化	Evolve label, 发展 is wrong
+t/bm.tdf#20	进化中……	"Evolving..." was just "进化。"
+t/bsk.tdf#1	恢复了英雄的 {生命值@	"果" is nonsense; HP = 生命值
+t/bsk.tdf#3	增加了英雄的 |防御@	DEF = 防御 (was 防护)
+t/bsk.tdf#5	消耗英雄的 {生命值@ 以恢复 $技能点@	garbled; SP = 技能点
+t/bsk.tdf#6	刺客	Assassin skill name, 凶手 is wrong
+t/bsk.tdf#7	用 }黑暗光环@ 攻击范围内的敌人。	dropped content; "Dark Aura" was truncated
+t/bsk.tdf#9	增加了英雄的 {生命值@ 和 $技能点@ 的恢复速度	garbled; HP/SP regen rate
+t/bsk.tdf#10	冰之面纱	skill name "Ice Veil" translated as bare 冰
+t/bsk.tdf#11	用 $冰之面纱@ 格挡攻击	mistranslation ("通过 $冰@")
+t/bsk.tdf#12	净化之火	Purification = 净化
+t/bsk.tdf#13	医治了英雄的一切 {状态异常@	status ailments = 状态异常
+t/bsk.tdf#14	光之波	Wave of Light (灯光 is wrong for Light here)
+t/bsk.tdf#15	用 {光之波@ 攻击敌人	consistent with skill name
+t/bsk.tdf#16	地狱之火	Hellfire was translated as bare 火
+t/bsk.tdf#17	召唤 {地狱之火@ 攻击敌人	consistent with skill name
+t/bsk.tdf#23	用 {火焰@ 攻击敌人	Flame translated as 燃烧, inconsistent with skill name
+t/bsm.tdf#0	如果精炼失败，装备将被摧毁，游戏将自动保存。	炼油 is wrong for refining; Equipment = 装备
+t/bsm.tdf#1	精炼装备	炼设备 is wrong
+t/bsm.tdf#2	要精炼的装备	清洁设备 is wrong
+t/bsm.tdf#8	精炼中……	炼油。 is wrong
+t/bsm.tdf#10	没有足够的炼金石！	redundant/awkward 石头
+t/bsm.tdf#11	没有足够的钱来精炼！	炼油 is wrong
+t/bsm.tdf#12	精炼失败，装备被毁！	炼油工作失败 wrong; equipment term
+t/bsm.tdf#14	无法再精炼。	literal but unnatural; fixed wording
+t/ed.tdf#1	}克莱尔站在前面，穿着休闲服，头发披散着。@ 	休衣服 is nonsense; casual clothes = 休闲服, hair down = 披散
+t/ed.tdf#3	'[伊恩]@ 你释放守护者的时候，你在想什么，克莱尔？	卫兵 is wrong for Guardian; grammar
+t/ed.tdf#4	|[克莱尔]@ 没什么理由，我只是听乌尔丽克说话时想起来的。	Ulrike name should be 乌尔丽克; mistranslated "remembered"
+t/ed.tdf#6	|[克莱尔]@ 嗯……; 你呢？	"现在，我知道。" does not match "Well..; What about you?"
+t/ed.tdf#7	'[伊恩]@ 嗯，当然，在你的帮助下，我已经完成了计划的一半。我想我应该完成另一半。	dropped "with your help"
+t/ed.tdf#10	|[克莱尔]@ 我在想，我就照顾孤儿院的孩子们吧。	"只能" is wrong
+t/ed.tdf#12	|[克莱尔]@ 嗯。	"现在，我知道。" does not match "Yeah."
+t/gm.tdf#9	野兽	BEAST menu means 野兽, not 魔兽
+t/gm.tdf#17	野兽	BEAST menu means 野兽, not 魔兽
+t/help.tdf#4	装备	Equipment = 装备 (glossary); was 设备
+t/help.tdf#5	物品制作与强化	"产品制造和改进" is wrong
+t/help.tdf#8	移动：D-Pad，2、4、6、8;检查/谈话：OK，5;普通攻击：OK，5;技能：1、3、7、9;恢复道具：0;切换恢复道具：#;迷你地图：*;菜单：R 	"收回项目" is wrong for Recovery Item; OK key dropped in Inspect line
+t/help.tdf#9	每种战斗风格都有独特的被动/主动技能。;被动技能始终生效，主动技能使用热键。;技能来自任务和升级，通过消耗技能点来解锁和升级它们。	garbled: 动态/活动者/排位 are wrong
+t/help.tdf#10	装备野兽以使用其技能。;用技能点解锁/升级它们，然后分配热键。;野兽会随你成长，并通过进化学习新技能。;在野兽管理者处购买、进化或更换野兽。	"让野兽使用它的技能" is wrong; fixed garbled lines (control ; count kept)
+t/help.tdf#11	升级可获得属性点，用于提升能力。;力量：攻击/防御。体力：生命值与恢复。敏捷：命中、闪避、暴击。意志：技能点与恢复。智力：暴击与野兽技能。;生命值与技能点会缓慢恢复，攻击时消耗技能点，消耗量因武器而异。	stat names wrong (STR/VIT/AGI/WIL/INT lines garbled); HP/SP
+t/help.tdf#12	装备需要一定的等级和荣誉。;等级低于要求时，无法穿戴。;荣誉低于要求时，可以穿戴，但无法发挥全部威力。;通过网络对战提升荣誉。	mistranslations ("值得尊重的低点", "功率"); Level/Honor terms
+t/help.tdf#13	炼金术士制作物品并附魔武器。;球体增加特性; 特性武器可以触发特殊效果。;晶体添加元素。;印章添加/替换属性选项（力量、体力等）。;铁匠精炼装备，失败则会毁坏装备。	garbled ("发魔武器", "匠", "设备"); Alchemist/Blacksmith/Seal terms
+t/help.tdf#14	在线与其他玩家对战，组队进行4人战斗，加入公会以获得支持并参加公会战。在市场中与其他玩家交易物品。;下载网络对战是免费的; 通话费用另行收取。	dropped "trade items" sentence; 协会 should be 公会; garbled
+t/help.tdf#15	网站：HANDS-ON.CO.KR;电子邮件：SUPPORT＠HANDS-ON.CO.KR;电话：02-565-80622;;;@J2ME 移植 + 修复 + 英文;补丁 }由 $Leidenschaftlich}。;;@移植版本 1.0.2-EN	"捷2ME" and "港口版本" are wrong; patch credit mistranslated. Unsure: email @ kept as full-width ＠ per existing choice
+t/itmatt.tdf#0	一闪	"一个子" is nonsense
+t/itmatt.tdf#5	眩晕	"惊" is wrong for Stun
+t/itmtp.tdf#0	双手大剑	"两手的大剑" is unnatural
+t/itmtp.tdf#3	匕首	Dagger translated as 刀子
+t/itmtp.tdf#4	钝器	"的武器" is nonsense
+t/itmtp.tdf#8	手套	Gloves translated as 套装
+t/itmtp.tdf#12	戒指	Ring translated as 环
+t/itmtp.tdf#17	智力的印章	"智能密封" inconsistent with other Seal names
+t/itmtp.tdf#19	水晶	Crystal translated as 水
+t/itmtp.tdf#21	魔法球体	"魔术球" wording; consistency with Orb
+t/itmtp.tdf#22	野兽进化血清	"动物进化血清" inconsistent with 进化血清
+t/itmtp.tdf#24	药水	Potion translated as 药物
+t/itmtp.tdf#25	高级药水	High Potion translated as 酒
+t/itmtp.tdf#31	卷轴	Scroll translated as 滚动
+t/itmtp.tdf#33	任务物品	"探求项目" is wrong for Quest Item
+t/itmtp.tdf#34	魔法卡	consistent with 魔法 naming
+t/itmtp.tdf#35	普通	Common (rarity) translated as 常见
+t/itmtp.tdf#38	英雄	Heroic rarity
+t/itmtp.tdf#39	等级	LV translated as 子
+t/itmtp.tdf#42	攻击	ATK translated as 其他
+t/itmtp.tdf#44	精炼等级	Refine Level, 水平 vs glossary Level 等级
+t/itmtp.tdf#52	火	Fire translated as 消防
+t/itmtp.tdf#53	土	Earth translated as 地球
+t/itmtp.tdf#54	光	Light translated as 灯光 (element)
+t/itmtp.tdf#56	轻甲	"轻盔甲" is wrong
+t/itmtp.tdf#57	重甲	"强的装甲" is wrong; matches 无法穿戴重甲
+t/itmtp.tdf#62	Ver S	"关于" is nonsense for item name; kept as name (unsure)
+t/nt.tdf#2	网络连接已	"是" is wrong
+t/nt.tdf#3	断开，重新连接	"丢了" is colloquial/unclear
+t/nt.tdf#4	？	ASCII ? should be full-width
+t/nt.tdf#12	单人	"单身" is wrong
+t/q.tdf#6	驯兽师	Beast Keeper glossary term (was 兽人)
+t/q.tdf#7	在中央商店见到驯兽师。	Beast Keeper glossary term (was 野兽守护者)
+t/q.tdf#9	野兽进化血清	"动物进化血清" inconsistent with 进化血清
+t/q.tdf#11	拜访圣殿	"参观寺" is nonsense
+t/q.tdf#12	我很好奇当前的教皇乌尔丽克。我们去圣殿见她吧。	Urlike name fixed to 乌尔丽克; dropped sentence
+t/q.tdf#29	两连击	"两次连接" is wrong for Combo
+t/q.tdf#32	我必须把肯尼思的信交给一个叫杜里安的人。	Kenneth = 肯尼思 (glossary)
+t/q.tdf#34	1000G;皮鞋	"子" is nonsense
+t/q.tdf#46	可疑人物	"怀疑的人" is awkward
+t/q.tdf#52	我遭到了可疑人物的伏击。沃尔夫冈也很可疑。	dropped second sentence
+t/q.tdf#57	沃尔夫冈临死前写下了克劳斯的名字。去找找他吧。	dropped "Let's find him"
+t/q.tdf#62	伏击是里德家族干的。去找奥利弗吧。	garbled; 雷德 inconsistent with 里德家族
+t/q.tdf#67	找到秘书并把书交给奥利弗，应该能赚一笔不错的钱。	garbled
+t/q.tdf#69	5000G	"五千克" is nonsense
+t/q.tdf#71	潜入里德家族	"入" lacks meaning of infiltrate
+t/q.tdf#72	让我们潜入里德家族，查明这一切背后的阴谋。	"透" should be 潜入
+t/q.tdf#76	击败家族首领	"家庭主" is garbled
+t/q.tdf#81	西尔瓦纳	name truncated; matches q#82

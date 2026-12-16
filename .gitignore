@@ -1,0 +1,90 @@
+# ==============================================================================
+# Build artifacts / saídas de compilação
+# ==============================================================================
+build/
+build_shot/
+build_switch/
+bin/
+obj/
+dist_windows/
+dist_android/
+AppDir/
+squashfs-root/
+*.AppImage
+*.exe
+*.dll
+*.so
+*.a
+*.o
+*.obj
+*.bmp
+*.log
+*.err
+screenshot_frame_*.bmp
+heroes_lore_2_*.zip
+*.nro
+*.nacp
+*.elf
+
+# ==============================================================================
+# Third-party cloned repositories (baixados pelo CI / clone manual)
+# ==============================================================================
+third_party/SDL2/
+third_party/SDL2_mixer/
+
+# ==============================================================================
+# Android build outputs
+# ==============================================================================
+.gradle/
+android/.gradle/
+android/app/build/
+android/build/
+android/local.properties
+android/.cxx/
+android/app/.cxx/
+*.apk
+*.aab
+# Keystore de assinatura: NÃO versionar (gerar/fornecer localmente e via Secrets no CI)
+android/app/heroes_lore_2.keystore
+*.keystore
+*.jks
+
+# ==============================================================================
+# Nintendo Switch build outputs
+# ==============================================================================
+romfs/
+
+# ==============================================================================
+# Runtime / saves / tokens locais do jogo
+# ==============================================================================
+hl_settings.ini
+cloud_auth.json
+rms/
+reference/extracted/rms/
+
+# ==============================================================================
+# Arquivos locais de revisão de vídeo / material de divulgação
+# (não fazem parte do projeto; mantidos apenas na máquina local)
+# ==============================================================================
+/video_out/
+/*.mp4
+/*.srt
+/overlay_*.png
+/Heroes_Lore_2_封面_1080p.png
+/fusion-pixel-font-*.zip
+/itmtp59.txt
+
+# ==============================================================================
+# IDE e configurações locais
+# ==============================================================================
+.idea/
+.vscode/
+.vs/
+*.user
+*.suo
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+desktop.ini
+.claude/settings.local.json

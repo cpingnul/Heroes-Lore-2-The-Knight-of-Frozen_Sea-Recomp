@@ -1,0 +1,125 @@
+id	ZH	reason
+itm/02#9.name	锯齿剑	Saw-Tooth mistranslated as 牙剑
+itm/02#10.name	钢制锯齿剑	Saw-Tooth; wording
+itm/02#14.name	刽子手的刀	Executioner mistranslated as 执行人
+itm/02#15.name	血腥军刀	Saber is 军刀, not 剑
+itm/02#21.name	毁灭者	Destroyer is a weapon name here, not 驱逐舰
+itm/02#23.name	半月军刀	Crescent Saber; 半月 alone is unclear
+itm/02#24.name	贝尔迪奇的剑	Berdiche spelled 贝尔迪奇 elsewhere; unify
+itm/03#1.name	驯服之刀	Tamed mistranslated as 养的
+itm/03#3.name	铁匕首	Leftover English 'Dagger'
+itm/03#4.name	双匕首	Leftover English 'Dagger' mistranslated as 双刀
+itm/03#5.name	考沃斯	Nonsense word 子; transliterated (EN term unclear)
+itm/03#6.name	铁考沃斯	Nonsense 铁的子; transliterated
+itm/03#7.name	猎人的考沃斯	Nonsense 猎人的夫; transliterated
+itm/03#8.name	弯刀	Crook mistranslated as 徒
+itm/03#9.name	金属弯刀	Crook mistranslated as 骗子
+itm/03#10.name	战斗弯刀	Crook; 战斗 incomplete
+itm/03#11.name	奎德	Nonsense word 类; transliterated
+itm/03#12.name	杀手的奎德	Nonsense 杀手的; transliterated
+itm/03#13.name	黑暗奎德	Nonsense 黑暗的; transliterated
+itm/03#16.name	混沌匕首	Dagger leftover/mistranslated as 小刀
+itm/03#17.name	风之爪	Nonsense 风的
+itm/03#19.name	灵魂匕首	Leftover English 'Dagger'
+itm/03#21.name	斩魔弯刀	Crook mistranslated as 骗子
+itm/03#22.name	灵魂奎德	Nonsense 灵魂
+itm/03#26.name	刺客的匕首	Leftover English 'Dagger'
+itm/03#28.name	巴哈拉的匕首	Leftover English 'Dagger'
+itm/03#29.name	水魔之牙	Nonsense 水魔的
+itm/03#31.name	朱雀之喙	Vermilion Bird mistranslated as 红鸟; beak not 口
+itm/03#32.name	幻影奎德	Phantom Quaid mistranslated as 幻象
+itm/04#0.name	木槌	Nonsense 木
+itm/04#1.name	硬木槌	Nonsense 硬木 (missing 槌)
+itm/04#2.name	镐	Pickaxe mistranslated as 鱼
+itm/04#3.name	硬镐	Nonsense 硬的皮克
+itm/04#4.name	铁大锤	Nonsense 铁
+itm/04#5.name	长钉锤	Nonsense 长; Mace = 钉锤
+itm/04#6.name	战斗钉锤	Nonsense 战斗马斯
+itm/04#7.name	钉锤	Nail Hammer mistranslated as 钉子
+itm/04#8.name	尖刺锤	Nonsense 子子
+itm/04#9.name	战锤	Nonsense 战争子
+itm/04#11.name	晨星锤	Morning Star weapon; 清晨星 incorrect
+itm/04#12.name	碎头锤	Head Smasher mistranslated as 头碎机
+itm/04#13.name	碎骨锤	Bone Smasher mistranslated as 骨折剂
+itm/04#14.name	断链锤	Break Chain mistranslated
+itm/04#15.name	橡木锤	Nonsense 树
+itm/04#16.name	钢镐	Steel Pickaxe; 钢铁 incomplete
+itm/04#17.name	风之大锤	Nonsense 风
+itm/04#18.name	眩晕锤	Stun Mash mistranslated as 惊的
+itm/04#19.name	臂击锤	Nonsense 子
+itm/04#20.name	重连枷	Flail mistranslated as 风
+itm/04#21.name	炽魂锤	Soul Heater mistranslated as 热气器
+itm/04#22.name	暴风锤	Squall Mash mistranslated as 鱼
+itm/04#23.name	恐怖之锤	Nonsense 恐怖的子
+itm/04#24.name	血腥链锤	Nonsense 血的链
+itm/04#25.name	黑龙之蹄	Nonsense 黑龙的子 (Hoof = 蹄)
+itm/04#27.name	领主权杖	Nonsense 主的杖
+itm/04#28.name	大十字架	Cross mistranslated as 十字
+itm/04#31.name	幻影星锤	Phantom Star mistranslated as 鬼星
+itm/05#6.name	战斗头盔	Battle Helm mistranslated as 战斗
+itm/05#12.name	回响头环	Echo Circlet mistranslated as 声圈
+itm/05#13.name	钢面具	Steel Mask mistranslated as 钢面膜
+itm/05#16.name	斩魔头环	Circlet mistranslated as 圈子
+itm/05#17.name	战斗头环	Circlet of Battle mistranslated as 战斗圈
+itm/05#20.name	赛博头盔	Cyber Headgear mistranslated as 网络头戴
+itm/05#25.name	光速头盔	Lightspeed Headgear mistranslated as 快速头戴
+itm/06#0.name	垫衬盔甲	Padded Armor mistranslated as 装甲
+itm/06#7.name	铜鳞甲胸甲	Breastplate mistranslated as 胸罩 (bra); scale lost
+itm/06#9.name	鳞甲胸甲	Breastplate mistranslated as 胸罩
+itm/06#11.name	铁鳞甲胸甲	Breastplate mistranslated as 胸罩
+itm/06#12.name	豹皮盔甲	Leopard missing (皮盔甲)
+itm/06#13.name	钢胸甲	Breastplate mistranslated as 胸罩
+itm/06#14.name	秘银胸甲	Nonsense 甲乳腺; Mithril = 秘银
+itm/06#16.name	箍带甲	Nonsense 带状邮件
+itm/06#18.name	札甲	Nonsense 片邮件 (Splint Mail)
+itm/06#19.name	镶片甲	Nonsense 兰 (Brigandine)
+itm/06#20.name	板甲	Plate Mail mistranslated as 板邮件
+itm/06#22.name	暗影胸甲	Breastplate mistranslated as 胸罩
+itm/06#23.name	黑曜石胸甲	Nonsense 氧胸罩 (Obsidian)
+itm/06#25.name	冰鳞甲胸甲	Breastplate mistranslated as 胸罩
+itm/06#26.name	黑暗胸甲	Breastplate mistranslated as 胸罩
+itm/06#27.name	荆棘胸甲	Nonsense 的胸罩 (Bramble missing)
+itm/06#28.name	黑豹皮盔甲	Black Leopard missing 豹
+itm/06#29.name	黑铁胸甲	Breastplate mistranslated as 胸罩
+itm/06#32.name	冰海盔甲	Frozen Sea mistranslated as 冰的海军装甲; use glossary 冰海
+itm/06#34.name	圣殿骑士胸甲	Breastplate mistranslated as 胸罩
+itm/06#36.name	骑兵胸甲	Breastplate mistranslated as 胸罩
+itm/06#37.name	秘银链衫	Mithril mistranslated as 甲
+itm/06#39.name	寒风胸甲	Breastplate mistranslated as 胸罩
+itm/06#40.name	黑暗深渊胸甲	Breastplate mistranslated as 胸罩; Abyss mistranslated
+itm/06#41.name	霜鳞胸甲	Nonsense 冰量胸罩
+itm/06#43.name	红狮子胸甲	Breastplate mistranslated as 胸罩
+itm/06#44.name	贝尔迪奇的长袍	Garb mistranslated as 的 (incomplete); Berdiche unified
+itm/06#45.name	宗教裁判胸甲	Inquisition mistranslated as 审讯; Breastplate as 胸罩
+itm/06#46.name	狂战士胸甲	Berserker mistranslated as 护; Breastplate as 胸罩
+itm/06#47.name	科尔沃斯刺客服	Nonsense 杀手加尔布; Garb = 服
+itm/06#48.name	恶魔胸甲	Breastplate mistranslated as 胸罩
+itm/06#49.name	炙热胸甲	Scorching mistranslated; Breastplate as 胸罩
+itm/08#0.name	布手套	Nonsense 布袋手套
+itm/08#7.name	铜鳞手套	Scale lost (铜手套)
+itm/08#9.name	鳞甲护手	Gauntlet mistranslated as 尺度手套
+itm/08#11.name	钢鳞手套	Steel Scale Gloves duplicated as 钢手套; scale lost
+itm/08#14.name	秘银护手	Nonsense 子手套
+itm/08#16.name	箍带护手	Nonsense 带带手套
+itm/08#17.name	战斗护腕	Wrist Guard mistranslated as 手腕警卫
+itm/08#18.name	札甲护手	Nonsense 子手套
+itm/08#19.name	铆钉手套	Studded mistranslated as 手套 only
+itm/08#20.name	板甲护手	Nonsense 盘子手套
+itm/08#23.name	黑曜石护手	Nonsense 片手套
+itm/08#24.name	寒风之触	Touch mistranslated as 感受
+itm/08#25.name	冰鳞手套	Nonsense 冰尺手套
+itm/08#27.name	荆棘手套	Bramble missing (手套)
+itm/08#28.name	黑豹皮手套	Mistranslated 黑色皮手套; Leopard missing
+itm/08#32.name	冰海手套	Frozen Sea mistranslated as 冰的海; use glossary 冰海
+itm/08#33.name	冰狮子手套	Nonsense 子手套 (Frost Leopard)
+itm/08#34.name	圣殿骑士护手	Gauntlet as 寺骑士手套; Temple = 圣殿
+itm/08#36.name	骑兵护腕	Wrist Guard mistranslated as 手腕警卫
+itm/08#37.name	秘银链手套	Mithril Chain mistranslated as 甲链
+itm/08#38.name	天使之触	Touch mistranslated as 触摸一个天使
+itm/08#40.name	黑暗深渊之手	Nonsense 黑暗深的手; Abyss missing
+itm/08#41.name	霜鳞护手	Nonsense 冰尺度手套
+itm/08#42.name	恐惧之触	Touch mistranslated as 感受
+itm/08#44.name	贝尔迪奇的手	Berdiche unified; 伯迪奇 mistranslation
+itm/08#45.name	宗教裁判官之手	Inquisitor mistranslated as 调查员
+itm/08#46.name	狂战士护手	Nonsense 班塞克手套
+itm/08#48.name	恶魔之握	Grip mistranslated as 感冒 (cold)
